@@ -39,7 +39,7 @@
   },
   "dependencies": {
     "@spooldoc/core": "workspace:*",
-    "node-jt400": "^7.0.1"
+    "node-jt400": "^8.0.0"
   },
   "devDependencies": {
     "@types/node": "^22.20.5",
