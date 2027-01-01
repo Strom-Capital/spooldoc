@@ -51,17 +51,17 @@
     "demo": "tsx scripts/demo-extract.ts"
   },
   "dependencies": {
-    "docx": "~9.15.0",
-    "fast-xml-parser": "^5.11.2",
-    "fflate": "^0.8.3",
-    "hucre": "1.3.0",
+    "docx": "~9.22.0",
+    "fast-xml-parser": "^5.12.2",
+    "fflate": "^0.8.4",
+    "hucre": "1.4.0",
     "yaml": "^2.9.1",
     "zod": "^4.6.7"
   },
   "devDependencies": {
-    "@types/node": "^22.20.5",
-    "tsx": "^4.23.15",
+    "@types/node": "^22.20.8",
+    "tsx": "^4.23.16",
     "typescript": "^6.0.3",
-    "vitest": "^5.0.5"
+    "vitest": "^5.1.2"
   }
 }
